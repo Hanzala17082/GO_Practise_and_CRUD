@@ -1,0 +1,17 @@
+{{define "layout"}}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{template "title" .}}</title>
+</head>
+<body>
+    <header>
+        <a href="/login">Login</a> | 
+        <a href="/signup">Signup</a> | 
+        <a href="/posts">Posts</a>
+    </header>
+    <hr>
+    {{template "content" .}}
+</body>
+</html>
+{{end}}
